@@ -4,9 +4,8 @@
 
 # arch-autoupdate
 
-Upgrades an Arch Linux desktop on its own when fixed rules, with no language model, score the
-pending pacman upgrade high enough, and installs it at the next boot, before the login screen.
+arch-autoupdate now lives in ai-arch, at
+[https://github.com/zululima/ai-arch/tree/main/arch-autoupdate](https://github.com/zululima/ai-arch/tree/main/arch-autoupdate),
+with the history of this repository up to 26bbad4. This repository is archived.
 
-[src/docs/how-it-works.md](src/docs/how-it-works.md) has the commands and the rules, and
-[src/installing.md](src/installing.md) what installing it puts where. Code AGPL-3.0-or-later, the
-rest CC BY-SA 4.0.
+Code AGPL-3.0-or-later, the rest CC BY-SA 4.0.
